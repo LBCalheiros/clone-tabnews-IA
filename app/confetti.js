@@ -7,7 +7,9 @@ export default function PageConfetti() {
   const [Confetti, setConfetti] = useState(null);
 
   useEffect(() => {
-    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const motionPreference = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    );
     if (motionPreference.matches) return;
 
     const updateDimensions = () =>
@@ -19,7 +21,9 @@ export default function PageConfetti() {
     let idleId;
     let timeoutId;
     const loadConfetti = () => {
-      import("react-confetti").then((module) => setConfetti(() => module.default));
+      import("react-confetti").then((module) =>
+        setConfetti(() => module.default),
+      );
     };
 
     if ("requestIdleCallback" in window) {

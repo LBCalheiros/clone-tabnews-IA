@@ -11,9 +11,16 @@ Este repositório se propõe a desenvolver e integrar uma plataforma inspirada n
 - Preservar uma interface simples e acessível enquanto o produto evolui.
 - Manter as versões de dependências e o `package-lock.json` sincronizados.
 - Não adicionar dependências ou funcionalidades além do necessário para a tarefa solicitada.
+- Usar ESLint com a configuração Flat Config em `eslint.config.mjs` e as regras `core-web-vitals` do Next.js.
+- Usar Prettier para formatar; manter as opções em `.prettierrc.json` e as exclusões em `.prettierignore`.
+- Executar `npm run format:check` e `npm run lint` para verificar formatação e lint. Usar `npm run format` para formatar e `npm run lint:fix` somente quando a tarefa incluir correções automáticas de lint.
 
 # Comandos disponíveis
 
 - `npm run dev`: inicia o servidor de desenvolvimento.
 - `npm run build`: gera a versão de produção.
 - `npm start`: inicia a versão de produção já compilada.
+- `npm run lint`: verifica o código com ESLint.
+- `npm run lint:fix`: aplica correções automáticas do ESLint.
+- `npm run format`: formata os arquivos aceitos pelo Prettier.
+- `npm run format:check`: verifica se os arquivos estão formatados.
