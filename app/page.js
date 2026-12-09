@@ -1,4 +1,5 @@
 import Confetti from "./confetti";
+import ThemeToggle from "./theme-toggle";
 
 async function getPublishedContentCount() {
   try {
@@ -23,7 +24,10 @@ export default async function Home() {
     <main className="construction-page">
       <Confetti />
       <section className="construction-card" aria-labelledby="page-title">
-        <p className="eyebrow">TabNews · em construção</p>
+        <div className="card-header">
+          <p className="eyebrow">TabNews · em construção</p>
+          <ThemeToggle />
+        </div>
         <h1 id="page-title">Estamos construindo o próximo capítulo.</h1>
         <p className="description">
           Estamos neste exato momento reconstruindo o TabNews, um lugar na
