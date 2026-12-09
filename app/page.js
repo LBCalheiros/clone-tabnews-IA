@@ -23,11 +23,9 @@ export default async function Home() {
   return (
     <main className="construction-page">
       <Confetti />
+      <ThemeToggle />
       <section className="construction-card" aria-labelledby="page-title">
-        <div className="card-header">
-          <p className="eyebrow">TabNews em construção</p>
-          <ThemeToggle />
-        </div>
+        <p className="eyebrow">TabNews em construção</p>
         <h1 id="page-title">Estamos reconstruindo o TabNews.</h1>
         <p className="description">
           Esta plataforma reúne conteúdos técnicos diretos para quem trabalha
