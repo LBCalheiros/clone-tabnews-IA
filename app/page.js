@@ -25,14 +25,14 @@ export default async function Home() {
       <Confetti />
       <section className="construction-card" aria-labelledby="page-title">
         <div className="card-header">
-          <p className="eyebrow">TabNews · em construção</p>
+          <p className="eyebrow">TabNews em construção</p>
           <ThemeToggle />
         </div>
-        <h1 id="page-title">Estamos construindo o próximo capítulo.</h1>
+        <h1 id="page-title">Estamos reconstruindo o TabNews.</h1>
         <p className="description">
-          Estamos neste exato momento reconstruindo o TabNews, um lugar na
-          internet para quem trabalha com tecnologia e precisa consumir
-          conteúdos com valor concreto
+          Esta plataforma reúne conteúdos técnicos diretos para quem trabalha
+          com tecnologia. Enquanto o desenvolvimento avança, você pode ler as
+          publicações na versão oficial.
         </p>
         <div className="content-count" aria-live="polite">
           {contentCount === null ? (
@@ -50,7 +50,7 @@ export default async function Home() {
           target="_blank"
           rel="noreferrer"
         >
-          Visite o TabNews oficial <span aria-hidden="true">↗</span>
+          Visite o TabNews oficial
         </a>
       </section>
     </main>

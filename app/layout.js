@@ -1,9 +1,9 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Em Construção | TabNews",
+  title: "TabNews em construção",
   description:
-    "Estamos reconstruindo o TabNews, um lugar para conteúdos com valor concreto.",
+    "Plataforma em desenvolvimento inspirada no TabNews para conteúdos técnicos.",
 };
 
 const themeInitScript = `(() => {

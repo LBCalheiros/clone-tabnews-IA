@@ -64,10 +64,7 @@ export default function ThemeToggle() {
       aria-label={label}
       aria-pressed={theme === null ? undefined : isDark}
     >
-      <span aria-hidden="true">
-        {theme === null ? "◐" : isDark ? "☀" : "☾"}
-      </span>
-      <span>{theme === null ? "Tema" : isDark ? "Claro" : "Escuro"}</span>
+      {theme === null ? "Tema" : isDark ? "Tema claro" : "Tema escuro"}
     </button>
   );
 }
