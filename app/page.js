@@ -1,4 +1,5 @@
 import Confetti from "./confetti";
+import ThemeToggle from "./theme-toggle";
 
 async function getPublishedContentCount() {
   try {
@@ -22,13 +23,14 @@ export default async function Home() {
   return (
     <main className="construction-page">
       <Confetti />
+      <ThemeToggle />
       <section className="construction-card" aria-labelledby="page-title">
-        <p className="eyebrow">TabNews · em construção</p>
-        <h1 id="page-title">Estamos construindo o próximo capítulo.</h1>
+        <p className="eyebrow">TabNews em construção</p>
+        <h1 id="page-title">Estamos reconstruindo o TabNews.</h1>
         <p className="description">
-          Estamos neste exato momento reconstruindo o TabNews, um lugar na
-          internet para quem trabalha com tecnologia e precisa consumir
-          conteúdos com valor concreto
+          Esta plataforma reúne conteúdos técnicos diretos para quem trabalha
+          com tecnologia. Enquanto o desenvolvimento avança, você pode ler as
+          publicações na versão oficial.
         </p>
         <div className="content-count" aria-live="polite">
           {contentCount === null ? (
@@ -46,7 +48,7 @@ export default async function Home() {
           target="_blank"
           rel="noreferrer"
         >
-          Visite o TabNews oficial <span aria-hidden="true">↗</span>
+          Visite o TabNews oficial
         </a>
       </section>
     </main>

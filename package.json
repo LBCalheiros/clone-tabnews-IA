@@ -8,6 +8,8 @@
     "build": "next build",
     "start": "next start",
     "test": "npm run build && vitest run",
+    "test:unit": "vitest run --project unit",
+    "test:integration": "npm run build && vitest run --project integration",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",

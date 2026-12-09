@@ -46,7 +46,7 @@ export default function PageConfetti() {
       <Confetti
         width={dimensions.width}
         height={dimensions.height}
-        numberOfPieces={100}
+        numberOfPieces={300}
         recycle={false}
         gravity={0.16}
       />
