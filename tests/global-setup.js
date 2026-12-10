@@ -1,4 +1,5 @@
 import { spawn } from "node:child_process";
+import { existsSync } from "node:fs";
 import { createServer } from "node:net";
 import { setTimeout as delay } from "node:timers/promises";
 
@@ -27,6 +28,10 @@ async function stopServer(server) {
 }
 
 export default async function setup({ provide }) {
+  if (existsSync(".env.development")) {
+    process.loadEnvFile(".env.development");
+  }
+
   const port = await getAvailablePort();
   const server = spawn(
     process.execPath,

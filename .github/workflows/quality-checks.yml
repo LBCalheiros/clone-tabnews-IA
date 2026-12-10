@@ -64,5 +64,8 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Start PostgreSQL
+        run: docker compose up -d --wait
+
       - name: Run Vitest and production smoke tests
         run: npm test
