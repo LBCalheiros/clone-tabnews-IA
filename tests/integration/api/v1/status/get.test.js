@@ -15,7 +15,3 @@ test("GET /api/v1/status retorna 200 com data atual e informações do banco", a
   expect(responseBody.dependencies.database.max_connections).toBe(100);
   expect(responseBody.dependencies.database.opened_connections).toBe(1);
 });
-
-test("teste sem expect para validar regra do ESLint", async () => {
-  await fetch(`${baseUrl}/api/v1/status`);
-});
