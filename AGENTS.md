@@ -15,6 +15,7 @@ Este repositório se propõe a desenvolver e integrar uma plataforma inspirada n
 - Usar Prettier para formatar; manter as opções em `.prettierrc.json` e as exclusões em `.prettierignore`.
 - Usar o alias `@/*` configurado em `jsconfig.json` quando facilitar imports internos.
 - Organizar testes com Vitest separando testes unitários em `tests/unit/` e testes de integração/smoke em `tests/` ou `tests/integration/` (que sobem o servidor Next.js via `tests/global-setup.js`).
+- Toda rota precisa de um teste E2E que acesse o banco de dados de verdade (sem mocks de banco).
 - Executar `npm run format:check`, `npm run lint` e `npm test` para verificar formatação, lint e testes. Usar `npm run format` para formatar e `npm run lint:fix` somente quando a tarefa incluir correções automáticas de lint.
 
 # Comandos disponíveis
